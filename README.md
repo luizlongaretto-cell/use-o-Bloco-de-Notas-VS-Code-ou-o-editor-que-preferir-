@@ -1,0 +1,1 @@
+# use-o-Bloco-de-Notas-VS-Code-ou-o-editor-que-preferir-
